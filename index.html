@@ -53,6 +53,15 @@
         <p class="micro-label">Frizerski studio · Novi Sad · od 2012.</p>
         <h1>Studio<br>Ivana Kika</h1>
         <p class="hero-tagline">Samo zdrava kosa je lepa kosa</p>
+        <div class="hero-actions">
+          <a href="tel:+381628287678" class="btn btn-dark">Zakažite termin</a>
+          <a href="#usluge" class="link-arrow">Pogledajte usluge</a>
+        </div>
+        <p class="hero-meta">
+          <span>Kolorizacije</span>
+          <span>Šišanje</span>
+          <span>Nega</span>
+        </p>
       </div>
     </section>
 
@@ -127,11 +136,11 @@
       <div class="section-inner">
         <p class="micro-label reveal">Galerija</p>
         <h2 class="reveal">Iz studija</h2>
-        <div class="gallery-grid reveal">
-          <figure><img src="assets/galerija-1.jpg" alt="Frizura iz Studija Ivana Kika" loading="lazy"></figure>
-          <figure><img src="assets/galerija-2.jpg" alt="Frizura iz Studija Ivana Kika" loading="lazy"></figure>
-          <figure><img src="assets/galerija-3.jpg" alt="Frizura iz Studija Ivana Kika" loading="lazy"></figure>
-          <figure><img src="assets/hero.jpg" alt="Zdrava kosa — rad Studija Ivana Kika" loading="lazy"></figure>
+        <div class="gallery-grid">
+          <figure class="reveal"><img src="assets/galerija-1.jpg" alt="Frizura iz Studija Ivana Kika" loading="lazy"></figure>
+          <figure class="reveal"><img src="assets/galerija-2.jpg" alt="Frizura iz Studija Ivana Kika" loading="lazy"></figure>
+          <figure class="reveal"><img src="assets/galerija-3.jpg" alt="Frizura iz Studija Ivana Kika" loading="lazy"></figure>
+          <figure class="reveal"><img src="assets/hero.jpg" alt="Zdrava kosa — rad Studija Ivana Kika" loading="lazy"></figure>
         </div>
       </div>
     </section>
@@ -162,6 +171,8 @@
             <a href="https://www.instagram.com/studio_ivana_kika/" target="_blank" rel="noopener">@studio_ivana_kika</a>
           </li>
         </ul>
+        <a href="tel:+381628287678" class="btn btn-light reveal">Pozovite i zakažite</a>
+        <p class="contact-note reveal">Termini se najbrže zakazuju telefonom ili porukom na Instagramu.</p>
       </div>
     </section>
 
@@ -186,6 +197,30 @@
       revealEls.forEach((el) => io.observe(el));
     } else {
       revealEls.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // Header shadow once the page is scrolled
+    const header = document.querySelector('.site-header');
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    document.addEventListener('scroll', onScroll, { passive: true });
+
+    // Highlight the nav link of the section in view
+    const navLinks = document.querySelectorAll('.site-nav a');
+    if ('IntersectionObserver' in window) {
+      const spy = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((link) => link.removeAttribute('aria-current'));
+            const active = document.querySelector(`.site-nav a[href="#${entry.target.id}"]`);
+            if (active) active.setAttribute('aria-current', 'true');
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      navLinks.forEach((link) => {
+        const section = document.querySelector(link.hash);
+        if (section) spy.observe(section);
+      });
     }
 
     // Mobile nav
