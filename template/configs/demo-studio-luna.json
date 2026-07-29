@@ -1,0 +1,54 @@
+{
+  "slug": "demo-studio-luna",
+  "theme": "sage",
+
+  "name": "Studio Luna",
+  "subtitle": "Salon lepote",
+  "city": "Beograd",
+  "foundedYear": 2018,
+  "heroTitle": "Studio|Luna",
+  "tagline": "Prirodna lepota, negovana s pažnjom",
+  "quote": "„Prirodna lepota, negovana s pažnjom.\"",
+
+  "metaDescription": "Studio Luna — salon lepote u Beogradu. Kolorizacije, šišanje i nega kose u mirnom, prirodnom ambijentu.",
+
+  "phoneDisplay": "060 123 45 67",
+  "phoneIntl": "+381601234567",
+  "address": "Primer ulica 1, Beograd",
+  "instagram": "studio.luna.demo",
+  "contactNote": "Termini se najbrže zakazuju telefonom ili porukom na Instagramu.",
+
+  "logo": "../../Logo.jpg",
+  "assetsDir": "../../assets",
+  "heroImage": "hero.jpg",
+
+  "about": {
+    "title": "Mir, pažnja i vreme samo za vas",
+    "text": "Studio Luna je zamišljen kao mesto gde se ne žuri. Svaki termin počinje razgovorom, a svaki tretman biramo prema stanju vaše kose — jer verujemo da nega daje rezultate koji se vide i posle izlaska iz salona."
+  },
+
+  "services": [
+    {
+      "title": "Kolorizacije",
+      "description": "Nijanse koje prate vaš ten i stil — od suptilnih prelaza do potpune promene, tehnikama koje čuvaju zdravlje vlasi.",
+      "image": "kolorizacija.jpg"
+    },
+    {
+      "title": "Šišanje",
+      "description": "Oblik koji prati vaše lice i teksturu kose, i frizura koju lako održavate kod kuće.",
+      "image": "sisanje.jpg"
+    },
+    {
+      "title": "Nega",
+      "description": "Dubinski tretmani prilagođeni stanju vaše kose — jer je zdrava kosa osnova svake dobre frizure.",
+      "image": "nega.jpg"
+    }
+  ],
+
+  "gallery": [
+    { "image": "galerija-1.jpg" },
+    { "image": "galerija-2.jpg" },
+    { "image": "galerija-3.jpg" },
+    { "image": "hero.jpg" }
+  ]
+}

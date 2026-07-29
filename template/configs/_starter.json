@@ -1,0 +1,54 @@
+{
+  "slug": "TODO-kebab-case-name",
+  "theme": "ivory",
+
+  "name": "TODO Ime studija",
+  "subtitle": "Frizerski studio",
+  "city": "TODO Grad",
+  "foundedYear": 2020,
+  "heroTitle": "TODO Prvi red|TODO Drugi red",
+  "tagline": "TODO Slogan studija",
+  "quote": "„TODO Citat ili slogan.\"",
+
+  "metaDescription": "TODO Opis za Google i društvene mreže (do ~160 karaktera).",
+
+  "phoneDisplay": "06X XXX XX XX",
+  "phoneIntl": "+3816XXXXXXXX",
+  "address": "TODO Ulica i broj, Grad",
+  "instagram": "TODO_instagram_handle_ili_obrisi_polje",
+  "contactNote": "Termini se najbrže zakazuju telefonom ili porukom na Instagramu.",
+
+  "logo": "TODO/putanja/do/logo.jpg",
+  "assetsDir": "TODO/putanja/do/foldera-sa-slikama",
+  "heroImage": "hero.jpg",
+
+  "about": {
+    "title": "TODO Naslov o studiju",
+    "text": "TODO Dva-tri iskrena pasusa o studiju: od kada postoji, po čemu je poseban, zašto se klijenti vraćaju."
+  },
+
+  "services": [
+    {
+      "title": "TODO Usluga 1",
+      "description": "TODO Opis usluge u 2-3 rečenice, iz ugla klijenta.",
+      "image": "usluga-1.jpg"
+    },
+    {
+      "title": "TODO Usluga 2",
+      "description": "TODO Opis usluge.",
+      "image": "usluga-2.jpg"
+    },
+    {
+      "title": "TODO Usluga 3",
+      "description": "TODO Opis usluge.",
+      "image": "usluga-3.jpg"
+    }
+  ],
+
+  "gallery": [
+    { "image": "galerija-1.jpg" },
+    { "image": "galerija-2.jpg" },
+    { "image": "galerija-3.jpg" },
+    { "image": "galerija-4.jpg" }
+  ]
+}

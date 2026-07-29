@@ -1,0 +1,60 @@
+{
+  "slug": "studio-ivana-kika",
+  "theme": "ivory",
+
+  "name": "Studio Ivana Kika",
+  "subtitle": "Frizerski studio",
+  "city": "Novi Sad",
+  "foundedYear": 2012,
+  "heroTitle": "Studio|Ivana Kika",
+  "tagline": "Samo zdrava kosa je lepa kosa",
+  "quote": "„Samo zdrava kosa je lepa kosa.\"",
+
+  "metaDescription": "Studio Ivana Kika — profesionalni frizerski studio u Novom Sadu od 2012. Kolorizacije, šišanje i nega kose. Samo zdrava kosa je lepa kosa. Jovana Cvijića 29.",
+  "ogDescription": "Kolorizacije, šišanje i nega kose od 2012. Samo zdrava kosa je lepa kosa.",
+
+  "phoneDisplay": "062 828 76 78",
+  "phoneIntl": "+381628287678",
+  "address": "Jovana Cvijića 29, Novi Sad",
+  "mapsQuery": "Jovana Cvijića 29, Novi Sad 21000, Serbia",
+  "instagram": "studio_ivana_kika",
+  "contactNote": "Termini se najbrže zakazuju telefonom ili porukom na Instagramu.",
+
+  "logo": "../../Logo.jpg",
+  "assetsDir": "../../assets",
+  "heroImage": "hero.jpg",
+  "heroAlt": "Zdrava, negovana kosa — Studio Ivana Kika",
+
+  "about": {
+    "title": "Više od decenije posvećenosti kosi",
+    "text": "Studio Ivana Kika postoji od 2012. godine i od prvog dana radi po istom principu: kosa prvo mora da bude zdrava, pa tek onda sve ostalo. Svaki tretman počinje razgovorom i procenom stanja kose — bez prečica i bez kompromisa. Zato nam se klijentkinje vraćaju godinama."
+  },
+
+  "services": [
+    {
+      "title": "Kolorizacije",
+      "description": "Od nežnih prelaza do potpune promene — nijansu biramo zajedno, prema tenu, stilu i stanju kose. Radimo tehnikama koje čuvaju vlas, da boja izgleda dobro i nedeljama posle izlaska iz studija.",
+      "image": "kolorizacija.jpg",
+      "alt": "Kolorizacija kose u Studiju Ivana Kika"
+    },
+    {
+      "title": "Šišanje",
+      "description": "Šišanje kod nas počinje pričom, a ne makazama. Oblik koji prati vaše lice i teksturu kose — i frizura koju bez muke održavate i kod kuće.",
+      "image": "sisanje.jpg",
+      "alt": "Šišanje u Studiju Ivana Kika"
+    },
+    {
+      "title": "Nega",
+      "description": "Dubinski tretmani za kosu koja je izgubila snagu i sjaj. Negu biramo prema stanju vlasi, jer je zdrava kosa osnova svake dobre frizure.",
+      "image": "nega.jpg",
+      "alt": "Tretman nege kose u Studiju Ivana Kika"
+    }
+  ],
+
+  "gallery": [
+    { "image": "galerija-1.jpg", "alt": "Frizura iz Studija Ivana Kika" },
+    { "image": "galerija-2.jpg", "alt": "Frizura iz Studija Ivana Kika" },
+    { "image": "galerija-3.jpg", "alt": "Frizura iz Studija Ivana Kika" },
+    { "image": "hero.jpg", "alt": "Zdrava kosa — rad Studija Ivana Kika" }
+  ]
+}

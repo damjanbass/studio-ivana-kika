@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{metaTitle}}</title>
+  <meta name="description" content="{{metaDescription}}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{metaTitle}}">
+  <meta property="og:description" content="{{ogDescription}}">
+  <meta property="og:image" content="assets/{{heroImage}}">
+  <meta property="og:locale" content="{{ogLocale}}">
+
+  <link rel="icon" href="assets/{{logoFile}}">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="{{fontsHref}}" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#pocetna" class="wordmark">
+      <img src="assets/{{logoFile}}" alt="{{name}}" class="wordmark-logo" width="32" height="32">
+      {{name}}
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="{{labelNavAria}}">
+      <a href="#o-studiju">{{labelNavAbout}}</a>
+      <a href="#usluge">{{labelNavServices}}</a>
+      <a href="#galerija">{{labelNavGallery}}</a>
+      <a href="#kontakt">{{labelNavContact}}</a>
+    </nav>
+    <div class="header-right">
+      <a href="tel:{{phoneIntl}}" class="header-phone">{{phoneDisplay}}</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="{{labelMenuOpen}}" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="pocetna">
+      <div class="hero-media">
+        <img src="assets/{{heroImage}}" alt="{{heroAlt}}" fetchpriority="high">
+      </div>
+      <div class="hero-panel">
+        <p class="micro-label">{{subtitle}} · {{city}} · {{labelSince}} {{foundedYear}}.</p>
+        <h1>{{heroTitleHtml}}</h1>
+        <p class="hero-tagline">{{tagline}}</p>
+        <div class="hero-actions">
+          <a href="tel:{{phoneIntl}}" class="btn btn-dark">{{labelBookButton}}</a>
+          <a href="#usluge" class="link-arrow">{{labelViewServices}}</a>
+        </div>
+        <p class="hero-meta">
+          <!-- BEGIN:heroMeta -->
+          <span>{{title}}</span>
+          <!-- END:heroMeta -->
+        </p>
+      </div>
+    </section>
+
+    <!-- O STUDIJU -->
+    <section class="section about reveal" id="o-studiju">
+      <div class="section-inner narrow">
+        <p class="micro-label">{{labelNavAbout}}</p>
+        <h2>{{aboutTitle}}</h2>
+        <p class="lead">
+          {{aboutText}}
+        </p>
+      </div>
+    </section>
+
+    <!-- USLUGE -->
+    <section class="section services" id="usluge">
+      <div class="section-inner">
+        <p class="micro-label reveal">{{labelNavServices}}</p>
+        <h2 class="reveal">{{labelServicesTitle}}</h2>
+
+        <!-- BEGIN:service -->
+        <div class="service reveal">
+          <figure class="service-media">
+            <img src="assets/{{image}}" alt="{{alt}}" loading="lazy">
+          </figure>
+          <div class="service-text">
+            <span class="service-index">{{index}}</span>
+            <h3>{{title}}</h3>
+            <p>
+              {{description}}
+            </p>
+          </div>
+        </div>
+        <!-- END:service -->
+
+      </div>
+    </section>
+
+    <!-- GALERIJA -->
+    <section class="section gallery" id="galerija">
+      <div class="section-inner">
+        <p class="micro-label reveal">{{labelNavGallery}}</p>
+        <h2 class="reveal">{{labelGalleryTitle}}</h2>
+        <div class="gallery-grid">
+          <!-- BEGIN:galleryItem -->
+          <figure class="reveal"><img src="assets/{{image}}" alt="{{alt}}" loading="lazy"></figure>
+          <!-- END:galleryItem -->
+        </div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-band reveal" aria-label="{{labelQuoteAria}}">
+      <blockquote>
+        <p>{{quote}}</p>
+      </blockquote>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section contact" id="kontakt">
+      <div class="section-inner narrow">
+        <p class="micro-label reveal">{{labelNavContact}}</p>
+        <h2 class="reveal">{{labelContactTitle}}</h2>
+        <ul class="contact-list reveal">
+          <li>
+            <span class="contact-label">{{labelPhone}}</span>
+            <a href="tel:{{phoneIntl}}">{{phoneDisplay}}</a>
+          </li>
+          <li>
+            <span class="contact-label">{{labelAddress}}</span>
+            <a href="{{mapsHref}}" target="_blank" rel="noopener">{{address}}</a>
+          </li>
+          <!-- IF:instagram -->
+          <li>
+            <span class="contact-label">Instagram</span>
+            <a href="https://www.instagram.com/{{instagram}}/" target="_blank" rel="noopener">@{{instagram}}</a>
+          </li>
+          <!-- ENDIF:instagram -->
+        </ul>
+        <a href="tel:{{phoneIntl}}" class="btn btn-light reveal">{{labelCallButton}}</a>
+        <p class="contact-note reveal">{{contactNote}}</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© {{name}}, {{foundedYear}}–{{currentYear}} · {{city}}</p>
+  </footer>
+
+  <script>
+    // Fade-in on scroll
+    const revealEls = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+      revealEls.forEach((el) => io.observe(el));
+    } else {
+      revealEls.forEach((el) => el.classList.add('is-visible'));
+    }
+
+    // Header shadow once the page is scrolled
+    const header = document.querySelector('.site-header');
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    onScroll();
+    document.addEventListener('scroll', onScroll, { passive: true });
+
+    // Highlight the nav link of the section in view
+    const navLinks = document.querySelectorAll('.site-nav a');
+    if ('IntersectionObserver' in window) {
+      const spy = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((link) => link.removeAttribute('aria-current'));
+            const active = document.querySelector(`.site-nav a[href="#${entry.target.id}"]`);
+            if (active) active.setAttribute('aria-current', 'true');
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px' });
+      navLinks.forEach((link) => {
+        const section = document.querySelector(link.hash);
+        if (section) spy.observe(section);
+      });
+    }
+
+    // Mobile nav
+    const toggle = document.getElementById('nav-toggle');
+    const nav = document.getElementById('site-nav');
+    toggle.addEventListener('click', () => {
+      const open = document.body.classList.toggle('nav-open');
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? '{{labelMenuClose}}' : '{{labelMenuOpen}}');
+    });
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        document.body.classList.remove('nav-open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+
+</body>
+</html>
